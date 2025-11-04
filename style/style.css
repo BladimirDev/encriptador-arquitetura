@@ -1,14 +1,14 @@
 :root{
-  #010221
-  #0A7373
-  #B7BF99
-  #EDAA25
-  #C43302
+  --cor0: #E3FFFF;
+  --cor1: #B0FFFF;
+  --cor2: #6AD9D9;
+  --cor3: #0A7373;
+  --cor4: #124040;
 }
 
 body {
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  background: linear-gradient(to bottom, var(--cor4), #2a5298);
   color: #fff;
   display: flex;
   flex-direction: column;
@@ -23,7 +23,7 @@ h1 {
 }
 
 .container {
-  background-color: rgba(255, 255, 255, 0.1);
+  background-color: var(--cor3);
   padding: 20px 30px;
   border-radius: 10px;
   width: 90%;
@@ -32,7 +32,7 @@ h1 {
 }
 
 textarea {
-  width: 100%;
+  width: 95%;
   height: 100px;
   border: none;
   border-radius: 5px;
@@ -41,13 +41,17 @@ textarea {
   resize: none;
 }
 
+textarea:hover{
+  outline: var(--cor4);
+}
+
 button {
   width: 48%;
   margin-top: 10px;
   padding: 10px;
   border: none;
   border-radius: 5px;
-  background-color: #4CAF50;
+  background-color: var(--cor4);
   color: white;
   font-size: 16px;
   cursor: pointer;
@@ -55,7 +59,7 @@ button {
 }
 
 button:hover {
-  background-color: #45a049;
+  background-color: #1c5f5f;
 }
 
 .output {
@@ -63,12 +67,36 @@ button:hover {
   padding: 10px;
   background-color: rgba(255, 255, 255, 0.2);
   border-radius: 5px;
-    min-height: 50px;
-    font-weight: bold;
-    word-wrap: break-word;
+  min-height: 50px;
+  font-weight: bold;
+  word-wrap: break-word;
+  text-align: center;
 }
 
 .btn-container {
     display: flex;
     justify-content: space-between;
+}
+
+p{
+  font-size: 0.5em;
+}
+
+#copyBtn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--cor2);
+  color: var(--cor4);
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#copyBtn:hover {
+  background-color: var(--cor1);
 }

@@ -36,3 +36,23 @@ function decrypt() {
 
     document.getElementById("outputText").innerText = "🔓 Texto descifrado:\n" + result;
 }
+
+// Botão pra copiar o texto de saída
+document.getElementById("copyBtn").addEventListener("click", () => {
+  const output = document.getElementById("outputText").innerText;
+
+  if (!output.trim()) {
+    alert("No tem texto para copiar 😅");
+    return;
+  }
+
+  // Copiar usando aquela api do navegador
+  navigator.clipboard.writeText(output)
+    .then(() => {
+      alert("✅ Texto copiado!");
+    })
+    .catch(err => {
+      console.error("Error al copiar: ", err);
+      alert("❌ Nâo conseguimos copiar :(");
+    });
+});
